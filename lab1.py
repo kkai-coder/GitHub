@@ -5,7 +5,7 @@ kkai@usc.edu
 Lab 1
 '''
 
-decision = input("Welcome to Seeds Marketplace, would you like to hear the specials for today? ")
+decision = input("Hello World ")
 
 if decision.lower() == "yes":
     order=input("Today we have our Salmon Bowl, Chicken Teriyaki Bowl, Chicken Tenders, and Caesar Salad which would you like?")
